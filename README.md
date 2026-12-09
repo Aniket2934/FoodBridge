@@ -156,7 +156,7 @@ Make sure you have installed:
 Open a terminal and execute:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/FoodBridge.git
+git clone https://github.com/Aniket2934/FoodBridge.git
 ```
 
 ### Step 2: Open the Project in STS
